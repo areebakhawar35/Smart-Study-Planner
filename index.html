@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Study Planner</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>✦</span>
+            StudyFlow
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link active">🏠 Dashboard</a>
+            <a href="#" class="nav-link">📚 Subjects</a>
+            <a href="#" class="nav-link">📝 Tasks</a>
+            <a href="#" class="nav-link">📅 Calendar</a>
+            <a href="#" class="nav-link">⏱️ Focus Mode</a>
+            <a href="#" class="nav-link">📊 Analytics</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link">⚙️ Settings</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <p class="small-text">Tuesday, October 6</p>
+                <h1>Good afternoon, Areeba 👋</h1>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">A</div>
+            </div>
+
+        </header>
+
+
+        <!-- Progress Card -->
+        <section class="progress-card">
+
+            <div>
+                <p class="card-label">TODAY'S PROGRESS</p>
+
+                <h2>Keep going! You're doing great.</h2>
+
+                <p class="muted">
+                    Complete your daily goals and keep your study streak alive.
+                </p>
+            </div>
+
+            <div class="progress-circle">
+                <span>72%</span>
+            </div>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <p>Study Time</p>
+                <h3>3h 20m</h3>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <p>Tasks Completed</p>
+                <h3>8</h3>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🔥</div>
+                <p>Study Streak</p>
+                <h3>6 Days</h3>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <p>Weekly Goal</p>
+                <h3>78%</h3>
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard Columns -->
+        <section class="dashboard-grid">
+
+            <!-- Today's Focus -->
+            <div class="dashboard-card">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="card-label">YOUR PRIORITIES</p>
+                        <h2>Today's Focus</h2>
+                    </div>
+
+                    <button class="view-btn">View All</button>
+                </div>
+
+
+                <div class="task-item">
+
+                    <div class="task-check"></div>
+
+                    <div class="task-info">
+                        <h3>JavaScript Practice</h3>
+                        <p>Web Development • 30 min</p>
+                    </div>
+
+                    <span class="priority high">High</span>
+
+                </div>
+
+
+                <div class="task-item">
+
+                    <div class="task-check"></div>
+
+                    <div class="task-info">
+                        <h3>Database Assignment</h3>
+                        <p>Database • 45 min</p>
+                    </div>
+
+                    <span class="priority medium">Medium</span>
+
+                </div>
+
+
+                <div class="task-item">
+
+                    <div class="task-check"></div>
+
+                    <div class="task-info">
+                        <h3>OOP Revision</h3>
+                        <p>Programming • 20 min</p>
+                    </div>
+
+                    <span class="priority low">Low</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Card -->
+            <div class="dashboard-card mood-card">
+
+                <p class="card-label">HOW ARE YOU FEELING?</p>
+
+                <h2>Today's Mood</h2>
+
+                <p class="muted">
+                    Select your mood and track how you feel while studying.
+                </p>
+
+                <div class="mood-options">
+
+                    <button>😫</button>
+                    <button>😐</button>
+                    <button>🙂</button>
+                    <button>😊</button>
+                    <button>🤩</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Smart Recommendation -->
+        <section class="recommendation">
+
+            <div class="recommendation-icon">
+                🧠
+            </div>
+
+            <div>
+                <p class="card-label">SMART RECOMMENDATION</p>
+
+                <h2>What should you study today?</h2>
+
+                <p>
+                    Your Web Development assignment is due tomorrow.
+                    We recommend giving it 30 minutes of focused study time today.
+                </p>
+            </div>
+
+            <button class="start-btn">
+                Start Focus →
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
